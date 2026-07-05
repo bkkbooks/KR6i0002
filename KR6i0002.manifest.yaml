@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0002_000.yaml, hash: 'sha256:9d7a2798b3cbf77970532b1e699a76eeabdbe912045a141c857956ddf89e6af2'}
-  - {seq: 1, filename: KR6i0002_001.yaml, hash: 'sha256:b5d4e0a490baf4e8f6032dd9d89a3b672c0bb8b9d0c40c77ac5478b15dc0b4f3'}
+  - {seq: 1, filename: KR6i0002_001.yaml, hash: 'sha256:2062d956cc68dee70ff866d2653bafa022b5e24f006f85a3cd0a173b2ad887f5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0002_001.markers.yaml, hash: 'sha256:9c44b9b2294889a8a93383989df4f0e54ea5b79becadd542e625830f3fbece08'}
+  - {seq: 0, role: markers, filename: assets/KR6i0002_000.markers.yaml, hash: 'sha256:0ad2d3b67934dc02bd044d608919af6ddcfdc40fb1f014413a20b9da08bf516f'}
+  - {seq: 1, role: markers, filename: assets/KR6i0002_001.markers.yaml, hash: 'sha256:30acdb8339d112d6490ad844784fe8aab2582ff720cae79200dd9be520bacd68'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說千佛因緣經
   type: juan
   level: 1
-hash: sha256:438b71163b7c4e995ed479be63c138fb8613367f9a231f1ca91103c6d44f9ade
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fb9ea84f97c3e387664a68bf1a7bc867c9749502e9e608eabed4820f3fe86799
