@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0002/v1
 canonical_location: https://kanripo.org/bkk/KR6i0002/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說千佛因緣經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0002_000.yaml, hash: 'sha256:9d7a2798b3cbf77970532b1e699a76eeabdbe912045a141c857956ddf89e6af2'}
-  - {seq: 1, filename: KR6i0002_001.yaml, hash: 'sha256:2062d956cc68dee70ff866d2653bafa022b5e24f006f85a3cd0a173b2ad887f5'}
+  - {seq: 1, filename: KR6i0002_001.yaml, hash: 'sha256:f62097d24e364872126b6b661260575e207dcd69c0bd54d546d0cde8079c1a9b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0002_000.markers.yaml, hash: 'sha256:0ad2d3b67934dc02bd044d608919af6ddcfdc40fb1f014413a20b9da08bf516f'}
-  - {seq: 1, role: markers, filename: assets/KR6i0002_001.markers.yaml, hash: 'sha256:30acdb8339d112d6490ad844784fe8aab2582ff720cae79200dd9be520bacd68'}
+  - {seq: 1, role: markers, filename: assets/KR6i0002_001.markers.yaml, hash: 'sha256:08abebc39402773c5d442f1d41cabf920b6f0f0c6a5b599054945a6db1d977c8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說千佛因緣經
   type: juan
   level: 1
-hash: sha256:fb9ea84f97c3e387664a68bf1a7bc867c9749502e9e608eabed4820f3fe86799
+hash: sha256:62e341d24532fff1f6e0fd1bc97f7db636940904960f147af0f022e4c7ed111a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
